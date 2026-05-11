@@ -1,31 +1,29 @@
 # AI Context Engineering Task Board
 
-An AI-native software engineering project exploring context engineering, memory banks, reusable workflows, and spec-driven development using React, TypeScript, and Vite.
+> AI-native software engineering project exploring memory banks, context engineering, reusable workflows, and spec-driven development.
 
 ---
 
-# Module 03 — Context Engineering: Memory Banks
+## Overview
 
 This repository was created as part of EPAM Module 03:
-"Context Engineering: Memory Banks"
+**Context Engineering: Memory Banks**.
 
-The primary goal of this lab was to understand how structured project context improves AI-assisted software development.
+The goal of the lab was to understand how structured context improves AI-assisted software development workflows.
 
-Instead of repeatedly explaining the project to AI tools, we designed a persistent memory system that helps AI understand:
+Instead of repeatedly explaining the project to AI tools, we designed a persistent memory system that allows AI to understand:
 
-- project architecture
-- coding conventions
-- workflows
-- domain terminology
-- development expectations
+- Architecture
+- Coding conventions
+- Development workflows
+- Domain terminology
+- Project expectations
 
 ---
 
-# What We Built
+# Memory Bank System
 
-We created a complete memory bank system for the project.
-
-## Memory Bank Structure
+## Structure
 
 ```txt
 memory-banks/
@@ -40,89 +38,146 @@ memory-banks/
 └── README.md
 
 memory-bank-impact.md
+```
 
+---
 
-What Each Memory Bank Does
-1. Architecture Overview
----Documents:
+# What Each Memory Bank Provides
 
-React + Vite + TypeScript stack
-folder structure
-component architecture
-localStorage persistence
-Drag & Drop architecture
-system design decisions
+| Memory Bank | Purpose |
+|---|---|
+| Architecture Overview | Documents system design, stack, component structure, persistence, and architectural decisions |
+| Coding Standards | Defines naming conventions, TypeScript rules, accessibility, formatting, and consistency rules |
+| Domain Glossary | Explains project-specific terminology and business concepts |
+| Development Workflow | Documents workflows, testing expectations, branching strategy, and implementation process |
 
-Purpose:
-Helps AI understand how the system is structured.
+---
 
-2. Coding Standards
+# Technologies
 
-Defines:
+- React
+- Vite
+- TypeScript
+- LocalStorage
+- Drag & Drop Architecture
+- AI-assisted development workflows
 
-strict TypeScript rules
-naming conventions
-hooks usage
-accessibility requirements
-formatting expectations
-project consistency rules
+---
 
-Purpose:
-Ensures AI-generated code follows team standards.
+# Memory Bank Impact Analysis
 
-3. Domain Glossary
+One of the key objectives of the lab was validating whether memory banks actually improve AI-generated output quality.
 
-Defines project-specific concepts such as:
+## WITHOUT Memory Banks
 
-Task
-Column
-Board
-DnD
-Snap-back
-useTasks
-personas
+Common problems observed:
 
-Purpose:
-Prevents AI from misunderstanding project terminology.
+- Generic code generation
+- Incorrect architecture assumptions
+- Inconsistent naming
+- Missing accessibility support
+- Incorrect persistence logic
+- Weak project alignment
 
-4. Development Workflow
+## WITH Memory Banks
 
-Documents:
+Observed improvements:
 
-epic dependency chains
-development flow
-testing expectations
-branching logic
-deployment workflow
-implementation process
+- Project-aware output
+- Correct architecture usage
+- Consistent naming conventions
+- Proper hooks implementation
+- LocalStorage integration
+- Accessibility support
+- Workflow alignment
 
-Purpose:
-Teaches AI how the team works.
+---
 
-Memory Bank Impact Test
+# Key Learning
 
-One of the most important parts of the lab was validating the actual impact of memory banks.
+This lab demonstrated an important concept:
 
-We compared AI-generated outputs:
+```txt
+Using AI ≠ Prompting AI
+```
 
-WITHOUT Memory Banks
+The real engineering skill is:
 
-Problems observed:
+```txt
+Designing AI workflows
+```
 
-generic code
-wrong architecture
-inconsistent naming
-missing accessibility
-incorrect persistence logic
-poor project alignment
-WITH Memory Banks
+Including:
 
-Improvements observed:
+- Context systems
+- Reusable specifications
+- Workflow orchestration
+- Architecture communication
+- Memory persistence
+- AI refinement pipelines
 
-project-aware output
-correct architecture
-correct naming conventions
-proper hooks usage
-localStorage integration
-accessibility support
-workflow alignment
+---
+
+# What We Learned
+
+Through this lab we learned how to:
+
+- Create persistent AI context
+- Build structured memory banks
+- Reduce repeated context explanations
+- Improve AI output consistency
+- Design reusable engineering workflows
+- Measure AI quality improvements
+- Apply AI-native software engineering practices
+
+---
+
+# Real-World Relevance
+
+This workflow reflects practices increasingly used in:
+
+- AI-native engineering teams
+- Product engineering
+- Enterprise software companies
+- Startups
+- AI-assisted development environments
+
+Compatible with tools such as:
+
+- GitHub Copilot
+- Claude Code
+- Cursor
+- Windsurf
+- Cline
+
+---
+
+# Final Insight
+
+The most important takeaway from this lab:
+
+> AI output quality depends heavily on context quality.
+
+Memory banks significantly improve:
+
+- Consistency
+- Maintainability
+- Engineering quality
+- Development speed
+
+while reducing:
+
+- Repeated explanations
+- Architecture drift
+- Correction time
+- Inconsistent outputs
+
+---
+
+# Author
+
+**Nursena Ercan**  
+Computer Engineering & Software Engineering Double Major Student
+
+GitHub:  
+https://github.com/NursenaErcan
